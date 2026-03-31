@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="1d8b0b72-e88d-40e4-902b-b2fc8ff5bb4c" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../.python-version" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/application/use_cases/commands/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/application/use_cases/commands/initiate_payment_for_order.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/application/use_cases/commands/refund_payment.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/application/use_cases/commands/sync_payment_status.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/application/use_cases/queries/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/application/use_cases/queries/check_order_integrity.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/application/use_cases/queries/get_order.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/application/use_cases/queries/get_order_ledger.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/application/use_cases/queries/get_order_list.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/application/use_cases/queries/get_payment.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/application/use_cases/queries/get_payment_history.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/domain/entities/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/domain/entities/ledger_entry.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/domain/entities/order.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/domain/entities/payment.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/domain/entities/payment_status_log.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/infrastructure/settings.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/presentation/api/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/presentation/api/v1/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/presentation/api/v1/routes/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/presentation/api/v1/routes/orders.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/presentation/api/v1/routes/payments.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/presentation/api/v1/schemas/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/presentation/api/v1/schemas/requests/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/presentation/api/v1/schemas/requests/initiate_payment_request.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/presentation/api/v1/schemas/requests/refund_payment_request.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/presentation/api/v1/schemas/responses/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/presentation/api/v1/schemas/responses/ledger_entry_response.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/presentation/api/v1/schemas/responses/order_list_response.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/presentation/api/v1/schemas/responses/order_response.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/presentation/api/v1/schemas/responses/payment_response.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/presentation/api/v1/schemas/responses/payment_status_response.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/shared/logging/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/shared/logging/context.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/shared/logging/setup.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/shared/networking/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/shared/networking/async_http_engine.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../design/api-design-specification-ru.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../docker-compose.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../pyproject.toml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../requirements.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../scripts/setup_database.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../sql/schema.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../sql/test_data.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../uv.lock" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 5,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3BdhjBgOIrrw30GSxreZskAA3IP" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "last_opened_file_path": "C:/Code/payments-service-sample/codebase"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-1cd77e80b48f-6d6dccd035ac-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-253.32098.74" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="1d8b0b72-e88d-40e4-902b-b2fc8ff5bb4c" name="Changes" comment="" />
+      <created>1774824987420</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1774824987420</updated>
+    </task>
+    <servers />
+  </component>
+</project>

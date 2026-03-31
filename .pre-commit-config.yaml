@@ -1,0 +1,36 @@
+# See https://pre-commit.com for more information.
+# See https://pre-commit.com/hooks.html for more hooks.
+
+default_stages: [pre-commit]
+
+repos:
+
+  # --- General Code Quality and Security ---
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v4.6.0
+    hooks:
+
+      # --- File Content Fixes ---
+      - id: trailing-whitespace  # Removes trailing whitespace.
+      - id: end-of-file-fixer  # Ensures that files end with a newline.
+
+      # --- Syntax and Structure Checks ---
+      - id: check-yaml  # Verifies that YAML files have valid syntax.
+      - id: check-toml  # Verifies that TOML files have valid syntax.
+      - id: check-merge-conflict  # Ensures that merge conflict markers are not present in committed files.
+      - id: check-added-large-files  # Prevents committing files exceeding the specified size.
+        args: ["--maxkb=1000"]
+
+      # --- Git-Specific Checks ---
+      - id: check-case-conflict  # Prevents file path conflicts on case-insensitive file systems.
+
+  # --- Python Linting and Formatting ---
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.12.2  # Latest stable release (https://github.com/astral-sh/ruff-pre-commit/releases).
+    hooks:
+      - id: ruff-check
+        args: [--fix]
+        types_or: [python, pyi]
+
+      - id: ruff-format
+        types_or: [python, pyi]

@@ -1,0 +1,17 @@
+# Python cache and bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+
+# IDE / editor settings
+.idea/
+.vscode/
+
+# Optional: OS-specific
+.DS_Store
+Thumbs.db

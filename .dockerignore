@@ -1,0 +1,102 @@
+# --- Python Compiled and Cache Files ---
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+
+# --- Python Packaging and Distribution ---
+.Python
+build/
+dist/
+develop-eggs/
+*.egg-info/
+*.egg
+.eggs/
+sdist/
+wheels/
+
+# --- Virtual Environments ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Logs and Temporary Files ---
+*.log
+*.log.*
+*.tmp
+
+# --- Test Scripts and Artifacts ---
+tests/
+test_*.py
+*_test.py
+.pytest_cache/
+.coverage
+coverage.xml
+*.cover
+.hypothesis/
+.tox/
+drafts/
+
+# --- Editor and IDE Files ---
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# --- Operating System Files ---
+.DS_Store
+Thumbs.db
+*.swp
+
+# --- Sensitive Information ---
+.env
+*.env
+config.ini
+secrets/
+credentials/
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints/
+
+# --- Backup Files ---
+*.bak
+*.backup
+
+# --- Git and Version Control ---
+.git/
+.gitignore
+
+# --- Docker-Specific Files ---
+.dockerignore
+Dockerfile
+docker-compose*.yml
+docker-compose*.yaml
+
+# --- Documentation ---
+README.md
+LICENSE
+*.md
+
+# --- CI/CD Configurations ---
+.circleci/
+.github/
+.gitlab-ci.yml
+.jenkins/
+
+# --- Local Databases and Dumps ---
+*.sql
+*.sqlite3
+*.db
+
+# --- Frontend Dependencies ---
+node_modules/
+dist-frontend/
+static/
+
+# --- Miscellaneous ---
+*.pid
+*.seed
+*.gz
+*.zip
+*.tar
